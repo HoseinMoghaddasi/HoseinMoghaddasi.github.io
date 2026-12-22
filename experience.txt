@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Experience, Track Record &amp; Publications | Hosein Moghaddasi — Principal Exploration Geophysicist</title>
+  <meta name="description" content="Comprehensive technical portfolio, 200+ mineral, hydrogeophysical, and engineering projects, 3D inversion stack (SimPEG), corporate training, and peer-reviewed publications of Hosein Moghaddasi, Principal Exploration Geologist &amp; Geophysicist (JK Geoscience Partners, Muscat Hub).">
+  <meta name="author" content="Hosein Moghaddasi">
+  <link rel="canonical" href="https://hoseinmoghaddasi.github.io/experience.html">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Hosein Moghaddasi — Full Exploration Portfolio &amp; Publications">
+  <meta property="og:description" content="16+ years in mineral exploration geophysics (Porphyry, Skarn, Epithermal Au-Ag, IOCG, IRGS), 3D constrained inversion (SimPEG), legacy data auditing, mine-site hydrogeophysics, and international technical training.">
+  <meta property="og:url" content="https://hoseinmoghaddasi.github.io/experience.html">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://hoseinmoghaddasi.github.io/experience.html",
+    "name": "Hosein Moghaddasi — Full Technical Experience, Track Record & Publications",
+    "dateModified": "2026-12-22",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Hosein Moghaddasi",
+      "jobTitle": "Principal Exploration Geologist & Geophysicist | International Technical Trainer",
+      "description": "Principal Exploration Geologist & Geophysicist and Co-Founder of JK Geoscience Partners with 16+ years of experience across 200+ mineral exploration, hydrogeophysical, and engineering projects. Specializes in geologically-constrained 3D inversion (SimPEG), legacy data upcycling, Continuous Poisson Wavelets (Geo-Response Analyzer v4.0), IP/Resistivity, Magnetics, EM/VTEM, QA/QC auditing, and corporate technical training.",
+      "email": "mailto:moghaddasihosein64@gmail.com",
+      "url": "https://hoseinmoghaddasi.github.io/",
+      "workLocation": {
+        "@type": "Place",
+        "name": "Muscat, Oman (Regional Hub — Worldwide Remote & International On-Site Deployment)"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "JK Geoscience Partners",
+        "url": "https://hoseinmoghaddasi.github.io/"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0009-0008-0943-3407"
+        }
+      ],
+      "sameAs": [
+        "https://hoseinmoghaddasi.github.io/",
+        "https://github.com/HoseinMoghaddasi",
+        "https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics",
+        "https://www.linkedin.com/in/hosein-moghaddasi/",
+        "https://orcid.org/0009-0008-0943-3407",
+        "https://www.researchgate.net/profile/Hosein-Moghaddasi",
+        "https://www.youtube.com/@Unearthing_Earth",
+        "https://doi.org/10.5281/zenodo.25279638"
+      ],
+      "knowsAbout": [
+        "Mineral Exploration Geophysics",
+        "Porphyry Copper-Gold-Molybdenum Systems",
+        "Porphyry-Related Skarn Deposits",
+        "Epithermal Gold-Silver Exploration",
+        "IOCG & Intrusion-Related Gold Systems (IRGS)",
+        "3D Potential-Field Inversion (SimPEG TreeMesh)",
+        "Induced Polarization (IP) & Electrical Resistivity Tomography (ERT)",
+        "Continuous Poisson Wavelets & Spatial-Domain Filtering",
+        "Hydrothermal Magnetite Destruction",
+        "Legacy Geophysical Data Auditing & Reprocessing",
+        "Geophysical Survey Design & Contractor QA/QC",
+        "Mine-Site Hydrogeophysics & Fractured-Rock Aquifers",
+        "Engineering Geophysics (Karst, Landslide, Solar Earthing & Corrosion)"
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Ph.D. Candidate in Geophysics (Geoelectrical & Electromagnetic Methods)",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Institute of Geophysics, University of Tehran"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "M.Sc. in Geophysics (Geoelectric)",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Institute of Geophysics, University of Tehran"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "B.Sc. in Geology",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Kharazmi University"
+          }
+        }
+      ]
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #172033;
+      --border: #243047;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --link: #60a5fa;
+      --max-w: 980px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 0.01em;
+    }
+    .brand span { color: var(--accent); }
+    nav.nav-links {
+      display: flex;
+      gap: 1.1rem;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+    }
+    nav.nav-links a { color: var(--muted); }
+    nav.nav-links a:hover { color: #fff; text-decoration: none; }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--surface) 0%, #0f172a 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      line-height: 1.2;
+      color: #fff;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin: 0 0 1.25rem;
+      max-width: 78ch;
+    }
+
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.2rem;
+      font-size: 0.92rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.9rem;
+      margin: 1.5rem 0 2.25rem;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+    }
+    .kpi strong {
+      display: block;
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+    .kpi span { font-size: 0.88rem; color: var(--muted); }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      color: #fff;
+      margin: 0 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1.05rem;
+      color: #f3f4f6;
+      margin: 1.25rem 0 0.5rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.2rem 1.25rem;
+    }
+    .card-tag {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+    .card h3 { margin-top: 0; }
+    .card p { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.95rem; }
+
+    ul.clean {
+      margin: 0.4rem 0 0;
+      padding-left: 1.2rem;
+    }
+    ul.clean li {
+      margin-bottom: 0.55rem;
+      color: #d1d5db;
+    }
+    ul.clean li strong { color: #fff; }
+
+    .meta-line {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    table.stack-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 0.94rem;
+    }
+    table.stack-table th, table.stack-table td {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    table.stack-table th {
+      background: var(--surface-alt);
+      color: var(--accent);
+      font-weight: 600;
+      width: 28%;
+    }
+    table.stack-table tr:last-child th,
+    table.stack-table tr:last-child td { border-bottom: none; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.8rem 1.25rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://hoseinmoghaddasi.github.io/">Hosein Moghaddasi <span>• JK Geoscience Partners</span></a>
+      <nav class="nav-links" aria-label="Section navigation">
+        <a href="https://hoseinmoghaddasi.github.io/">← Main Consulting Page</a>
+        <a href="#mineral-exploration">Mineral Exploration</a>
+        <a href="#hydrogeophysics">Hydrogeophysics &amp; Engineering</a>
+        <a href="#stack">Software Stack</a>
+        <a href="#training">Training &amp; Lectures</a>
+        <a href="#publications">Publications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <header class="hero">
+        <span class="badge">Full Technical Curriculum Vitae &amp; Project Archive</span>
+        <h1>Hosein Moghaddasi</h1>
+        <p class="subtitle">
+          <strong>Principal Exploration Geologist &amp; Geophysicist | International Technical Trainer</strong><br>
+          Co-Founder &amp; Principal Consultant, <strong>JK Geoscience Partners</strong> — Regional Hub: Muscat, Oman | Available for Worldwide Remote &amp; International On-Site Deployment.
+        </p>
+        <p class="subtitle" style="margin-bottom: 0;">
+          Over 16 years of integrated geological and geophysical consulting across 200+ mineral exploration, mine-site hydrogeophysical, and engineering projects. Primary focus on geologically-constrained 3D potential-field and DC/IP inversion, legacy geophysical data rescue, survey QA/QC, and drill-hole targeting across Porphyry, Skarn, Epithermal Au-Ag, IOCG, and Intrusion-Related Gold (IRGS) systems.
+        </p>
+
+        <div class="contact-strip">
+          <a href="mailto:moghaddasihosein64@gmail.com">moghaddasihosein64@gmail.com</a>
+          <a href="https://hoseinmoghaddasi.github.io/">Website</a>
+          <a href="https://www.linkedin.com/in/hosein-moghaddasi/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/HoseinMoghaddasi" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://orcid.org/0009-0008-0943-3407" target="_blank" rel="noopener">ORCID: 0009-0008-0943-3407</a>
+          <a href="https://doi.org/10.5281/zenodo.25279638" target="_blank" rel="noopener">Zenodo Technical Series</a>
+          <a href="https://www.researchgate.net/profile/Hosein-Moghaddasi" target="_blank" rel="noopener">ResearchGate</a>
+          <a href="https://www.youtube.com/@Unearthing_Earth" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </header>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <strong>16+ Years</strong>
+          <span>Integrated Exploration Geology &amp; Geophysics</span>
+        </div>
+        <div class="kpi">
+          <strong>200+ Projects</strong>
+          <span>Metallic/Non-Metallic Mining, Groundwater &amp; Engineering</span>
+        </div>
+        <div class="kpi">
+          <strong>250+ Surveys</strong>
+          <span>Geoelectrical (VES/ERT) &amp; Hydrogeophysical Studies</span>
+        </div>
+        <div class="kpi">
+          <strong>Global Remote</strong>
+          <span>Muscat, Oman Hub • Tethyan Belt, SE Asia &amp; Worldwide</span>
+        </div>
+      </div>
+
+      <!-- SECTION 1: LEADERSHIP & CAREER -->
+      <section id="career">
+        <h2>Leadership &amp; Professional Experience</h2>
+        <ul class="clean">
+          <li><strong>Co-Founder &amp; Principal Exploration Geophysicist — JK Geoscience Partners (Muscat, Oman Hub):</strong> Lead computational 3D inversion, legacy geophysical auditing, survey QA/QC, and drill-targeting advisory for international mining and exploration clients worldwide.</li>
+          <li><strong>CEO &amp; Principal Geologist/Geophysicist — Jarfabkavosh Consulting Engineering Co. (2013 – Present):</strong> Directed 200+ exploration, hydrogeophysical, and engineering geophysics campaigns across metallic/non-metallic mineral belts, industrial water-supply systems, and infrastructure sites.</li>
+          <li><strong>Geophysical Advisor (Part-Time) — Regional Mining &amp; Industrial Investment Holding (Aug 2020 – May 2022):</strong> Technical advisor for multi-deposit geophysical program design, airborne-vs-ground data integration, and target ranking across porphyry and base-metal assets.</li>
+          <li><strong>Groundwater Resources &amp; Hydrogeophysics Specialist — Consulting Engineering Firms (2010 – 2012):</strong> Executed regional hydrogeological assessments, geoelectrical surveys, and borehole siting programs for municipal and industrial water-supply projects.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 2: MINERAL EXPLORATION -->
+      <section id="mineral-exploration">
+        <h2>Mineral Exploration Geophysics &amp; 3D Inversion Track Record</h2>
+        <div class="card-grid" style="margin-bottom: 1.25rem;">
+          <div class="card">
+            <span class="card-tag">Southeast Asia • Indonesia</span>
+            <h3>International Exploration Audit (Aceh Jaya Project)</h3>
+            <p>Retained by an Indonesian mining consortium to audit legacy geophysical datasets and optimize subsurface drill targeting over Epithermal Gold (Au-Ag) and Skarn prospects without redundant field mobilization.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag">3D Inversion • SimPEG TreeMesh</span>
+            <h3>Constrained 3D Magnetic Inversion (Magnetite &amp; Skarn)</h3>
+            <p>Executed 3D Total Magnetic Intensity (TMI) inversions using SimPEG in Python with TreeMesh discretizations and Sparse/L2-norm regularization to delineate buried high-susceptibility magnetite and skarn orebodies for Leapfrog Geo integration.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag">Tethyan Metallogenic Belt • Blind Discovery</span>
+            <h3>Hydrothermal Magnetite Destruction Under Cover</h3>
+            <p>Applied Continuous Poisson Wavelets (Orders 1 &amp; 2 via Geo-Response Analyzer v4.0) to isolate a 400m hydrothermal magnetite-destruction zone beneath 15–20m of Quaternary cover—drill-confirmed with malachite and chalcopyrite mineralization.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag">Legacy Rescue &amp; Target Ranking</span>
+            <h3>Multi-Deposit Reprocessing &amp; Drill-Hole Delineation</h3>
+            <p>Independent geophysical advisor for reprocessing historical ground/airborne magnetics and IP/Resistivity datasets to delineate and rank borehole targets across Porphyry Cu-Au-Mo, IOCG, and Reduced Intrusion-Related Gold Systems (IRGS).</p>
+          </div>
+        </div>
+
+        <h3>Deposit Systems &amp; Regional Exploration Portfolio (Tethyan Metallogenic Belt)</h3>
+        <ul class="clean">
+          <li><strong>Porphyry Cu (± Mo, ± Au) Systems:</strong> Ground and airborne magnetic/radiometric integration, potassic vs. phyllic alteration zoning delineation, and legacy data reprocessing across multiple porphyry districts to isolate concealed intrusive centers and prioritize drill collars.</li>
+          <li><strong>Porphyry-Related Skarn &amp; IOCG Deposits:</strong> Ground magnetometry, network IP/Resistivity, and 3D susceptibility modeling to delineate buried intrusive plutonic bodies, magnetite-rich skarn zones, and IOCG targets.</li>
+          <li><strong>Epithermal Gold (Au-Ag) &amp; Intrusion-Related Gold (IRGS):</strong> Combined ground magnetometry and network IP/Resistivity profiling over epithermal gold-bearing structures and reduced intrusion-related gold targets.</li>
+          <li><strong>Ophiolitic &amp; Structural Mapping:</strong> Ground magnetic surveys across ophiolitic terranes for structural delineation and mineralization controls.</li>
+          <li><strong>Airborne &amp; UAV/Drone Geophysics Advisory:</strong> Comparative analysis of airborne magnetic/radiometric layers against ground magnetic surveys over porphyry systems; technical evaluation of UAV/drone-borne geomagnetic sensors, operational envelopes, and limitations for mineral exploration research institutes.</li>
+          <li><strong>Industrial Minerals &amp; Regional Economic Assessments:</strong> Geoelectrical (ERT) targeting of bentonite and bitumen (gilsonite) deposits; economic mineral potential assessments across <strong>30+ metallic zones</strong> (Cu, Au, Ag, Pb, Zn, Fe) and <strong>10+ non-metallic zones</strong> (bentonite, barite, silica, limonite, marble, limestone) along the Sanandaj-Sirjan tectonic belt.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 3: MINE-SITE HYDROGEOPHYSICS & ENGINEERING -->
+      <section id="hydrogeophysics">
+        <h2>Mine-Site Hydrogeophysics &amp; Engineering Geophysics</h2>
+        <p class="meta-line" style="margin-top: 0;">
+          Supporting arid-region mining operations (mine water supply, pit dewatering, slope stability) and utility-scale energy/civil infrastructure through rigorous electrical and electromagnetic field physics.
+        </p>
+        <div class="card-grid">
+          <div class="card">
+            <span class="card-tag">250+ Geoelectrical Projects</span>
+            <h3>Hard-Rock &amp; Arid-Region Hydrogeophysics</h3>
+            <p>Acquisition, processing, and hydrogeologically-constrained interpretation using Schlumberger VES, 2D ERT (including ABEM Terrameter LS 2), SP, IP, and Mise-a-la-Masse. Deliverables include mine-site and industrial water-supply targeting (including transboundary aquifer studies for steel/mining complexes), emergency municipal potable wellfields (25-well programs), underground dam site selection, and technical reporting across 800+ wells, 300+ springs, and 400+ qanats.</p>
+          </div>
+          <div class="card">
+            <span class="card-tag">Mining &amp; Energy Infrastructure</span>
+            <h3>Engineering &amp; Geotechnical Geophysics</h3>
+            <p>Geoelectrical (Pole-Dipole ERT) delineation of mine-trench landslide slip surfaces; karst cavity and fracture-zone mapping at dam spillways and municipal heritage slopes; railway steel-tunnel geophysical advisory; active-fault GPR supervision; and soil-resistivity, earthing-grid optimization, and cathodic-protection/corrosion studies for <strong>4 utility-scale solar power plants</strong> and industrial complexes.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: COMPUTATIONAL & SOFTWARE STACK -->
+      <section id="stack">
+        <h2>Computational Geophysics, Software &amp; Instrumentation</h2>
+        <table class="stack-table">
+          <tbody>
+            <tr>
+              <th>3D Inversion &amp; Modeling</th>
+              <td>SimPEG (Python-based 3D potential-field &amp; DC/IP inversion, TreeMesh discretizations, Sparse &amp; L2-norm regularization), RES2DINV, RES3DINV, RES2DMOD, IPI2Win</td>
+            </tr>
+            <tr>
+              <th>In-House Tool Development</th>
+              <td>Developer of <strong>Geo-Response Analyzer v4.0</strong> (spatial-domain Continuous Poisson Wavelet filtering &amp; multiscale edge analysis for magnetic and gravity datasets)</td>
+            </tr>
+            <tr>
+              <th>Spatial, GIS &amp; 3D Delivery</th>
+              <td>Geosoft Oasis Montaj, ParaView (calibrated 3D VTU / DXF / OBJ meshes ready for Leapfrog Geo), ArcGIS Pro, Surfer, Google Earth Pro (satellite &amp; structural photogeology)</td>
+            </tr>
+            <tr>
+              <th>Field Instrumentation</th>
+              <td>ABEM Terrameter LS 2 (Schlumberger VES, 2D ERT profiling), ground magnetometers, frequency/time-domain IP/Resistivity networks, GPR supervision</td>
+            </tr>
+            <tr>
+              <th>Languages</th>
+              <td>English (Professional Working Proficiency), Persian (Native)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- SECTION 5: EDUCATION -->
+      <section id="education">
+        <h2>Academic Credentials</h2>
+        <ul class="clean">
+          <li><strong>Ph.D. Candidate in Geophysics (Geoelectrical &amp; Electromagnetic Methods)</strong> — Institute of Geophysics, University of Tehran (2025 – 2028)</li>
+          <li><strong>M.Sc. in Geophysics (Geoelectric)</strong> — Institute of Geophysics, University of Tehran (2012 – 2015)<br>
+            <span class="meta-line">Thesis: Study of groundwater resources in hard rocks integrating satellite imagery processing with multi-array electrical methods (Resistivity, SP, IP; Schlumberger, Square, CRP, Mise-a-la-Masse).</span>
+          </li>
+          <li><strong>B.Sc. in Geology</strong> — Faculty of Science, Kharazmi University (2003 – 2007)</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 6: INTERNATIONAL TRAINING & KEYNOTES -->
+      <section id="training">
+        <h2>International Technical Training, Courses &amp; Keynote Lectures</h2>
+        <ul class="clean">
+          <li><strong>Online Course (Udemy — English):</strong> <a href="https://www.udemy.com/course/groundwater-exploration-study-focus-on-electrical-methods/" target="_blank" rel="noopener">Groundwater Exploration &amp; Study Focus on Electrical Methods</a></li>
+          <li><strong>Online Course (Udemy — English):</strong> <a href="https://www.udemy.com/course/interpretation-principles-of-geological-maps/" target="_blank" rel="noopener">Interpretation Principles of Geological Maps</a></li>
+          <li><strong>Corporate Executive Workshop Instructor (Aug 2026 &amp; Feb 2026):</strong> <em>Integration of Exploration Data and Optimization of Drill Hole Targeting</em> — delivered for national mineral exploration programs and private mining exploration teams.</li>
+          <li><strong>Keynote Speaker (Sep 2024):</strong> <em>Application of Geophysical Methods in the Study and Exploration of Copper (± Molybdenum, ± Gold) Porphyry Deposits</em> — 16th Symposium of the Iranian Society of Economic Geology, Tabriz University.</li>
+          <li><strong>Geophysical Society &amp; University Masterclasses (2022 – 2024):</strong> Delivered 8+ technical webinars and short courses for the National Iranian Geophysical Society, mining institutes, and universities on Porphyry &amp; IOCG Geology-Geophysics Synergy, Geomagnetic Surveying Principles, Geological Map Interpretation, and Geoelectrical Hydrogeophysics.</li>
+          <li><strong>Scientific Lecturer (2015):</strong> <em>Introduction to Time-Domain Electromagnetic (TDEM) Method and Relative Advantages in Groundwater Exploration</em> — 1st National Conference on Application of Geophysics in Groundwater Resources.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 7: PUBLICATIONS & OPEN-ACCESS SERIES -->
+      <section id="publications">
+        <h2>Peer-Reviewed Publications, Technical Series &amp; Symposia</h2>
+        <ul class="clean">
+          <li><strong>Open-Access Technical Series (2026):</strong> Moghaddasi, H. <em>Metallogeny-Driven Geophysics: Bridging Ore-Deposit Models with Geophysical Reality</em> (GitHub Knowledge Hub &amp; Zenodo Archive). Concept DOI: <a href="https://doi.org/10.5281/zenodo.25279638" target="_blank" rel="noopener">10.5281/zenodo.25279638</a> | <a href="https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics" target="_blank" rel="noopener">GitHub Repository</a>.</li>
+          <li><strong>Peer-Reviewed Journal Article (2024):</strong> Moghaddasi, H., Moghaddasi, M., &amp; Neyamadpour, A. <em>Analysis of some error-causing factors in two-dimensional geoelectrical studies and providing a solution to minimize them.</em> Journal of Economic Geology, 16(3), 123–136. DOI: <a href="https://doi.org/10.22067/econg.2024.1123" target="_blank" rel="noopener">10.22067/econg.2024.1123</a>.</li>
+          <li><strong>Symposium Paper (Sep 2024):</strong> Moghaddasi, H., Moghaddasi, M., &amp; Masnabadi, M. <em>Integrated use of analytical signal and upward continuation for exploration of porphyry deposits and delineation of alteration zones.</em> 16th Symposium of the Society of Economic Geology.</li>
+          <li><strong>Conference Paper (Feb 2024):</strong> Moghaddasi, H., &amp; Moghaddasi, M. <em>Analysis of error-causing factors in 2D geoelectrical studies and practical mitigation workflows.</em> 1st Conference of Geophysics in Mining.</li>
+          <li><strong>Symposium Paper (Sep 2023):</strong> Moghaddasi, H., &amp; Moghaddasi, M. <em>A new method for IP/Resistivity data acquisition in the frequency domain on a network.</em> 15th Symposium of the Society of Economic Geology.</li>
+          <li><strong>Conference Paper (Nov 2020):</strong> Moghaddasi, H., &amp; Moghaddasi, M. <em>The role of accurate bedrock topography delineation in successful groundwater exploration using Electrical Resistivity Tomography (ERT).</em> 19th Iranian Geophysics Conference (Oral Presentation).</li>
+          <li><strong>Congress Papers (2014 – 2019):</strong> Published 3 peer-reviewed conference papers on geophysical evaluation of ancient hydrogeological structures (Qanats) and agricultural/hydrogeological geophysics at the 1st National Congress on Ancient Water-Related Structures (2019) and 32nd National &amp; 1st International Geosciences Congress (2014).</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hosein Moghaddasi • Principal Exploration Geologist &amp; Geophysicist • JK Geoscience Partners (Regional Hub: Muscat, Oman)</p>
+    <p><a href="https://hoseinmoghaddasi.github.io/">Home</a> · <a href="https://hoseinmoghaddasi.github.io/llms.txt">llms.txt</a> · <a href="mailto:moghaddasihosein64@gmail.com">moghaddasihosein64@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
