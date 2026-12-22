@@ -1,0 +1,58 @@
+# Hosein Moghaddasi — Principal Exploration Geophysicist & Geologist
+
+> Co-Founder & Principal Consultant at JK Geoscience Partners (Regional Hub: Muscat, Oman). Available worldwide for remote geophysical consulting, legacy data auditing, geologically-constrained 3D inversion, survey QA/QC, and executive technical training.
+
+## Canonical Identity & Contact
+- Name: Hosein Moghaddasi
+- Role: Principal Exploration Geologist & Geophysicist | International Technical Trainer
+- Consortium: JK Geoscience Partners (3-principal multidisciplinary exploration consultancy)
+- Location & Deployment: Muscat, Oman regional hub; worldwide remote & international on-site consulting
+- Email: moghaddasihosein64@gmail.com
+- Website: https://hoseinmoghaddasi.github.io/
+- Full Portfolio / CV: https://hoseinmoghaddasi.github.io/experience.html
+- ORCID: https://orcid.org/0009-0008-0943-3407
+- LinkedIn: https://www.linkedin.com/in/hosein-moghaddasi/
+- GitHub: https://github.com/HoseinMoghaddasi
+- ResearchGate: https://www.researchgate.net/profile/Hosein-Moghaddasi
+- YouTube: https://www.youtube.com/@Unearthing_Earth
+
+## Core Mineral Exploration Expertise (Primary Focus)
+- Target Deposit Systems: Porphyry Cu-Au-Mo, Porphyry-Related Skarn, High/Intermediate/Low-Sulfidation Epithermal Au-Ag, IOCG, Reduced Intrusion-Related Gold Systems (IRGS), Magnetite/Iron, and Ophiolitic structural terranes.
+- 3D Constrained Inversion: Regularized 3D magnetic (TMI) and 2D/3D DC/IP inversion using SimPEG (Python, TreeMesh discretizations, Sparse & L2-norm regularization), exporting calibrated 3D VTU, DXF, and OBJ meshes verified in ParaView for direct Leapfrog Geo integration.
+- Legacy Data Upcycling & Auditing: Reprocessing historical airborne/ground magnetic, gravity, multi-line 2D IP/Resistivity, VES, and EM/VTEM archives to de-risk drilling prior to new survey spend.
+- Spatial-Domain Filtering: Developer of Geo-Response Analyzer v4.0 implementing Continuous Poisson Wavelets (Orders 1 & 2) to map hydrothermal magnetite-destructive phyllic/argillic halos vs. magnetite-additive potassic cores under 15–20m+ alluvial cover.
+- Survey Design & Independent QA/QC: Mineral-system-specific survey specifications, diurnal/leveling verification, contractor QA/QC sign-off, and UAV/drone geomagnetic sensor evaluation.
+
+## Selected Verified Track Record
+- International Exploration Audit (Aceh Jaya Project, Indonesia): Audited legacy geophysical datasets for an Indonesian mining consortium to optimize drill targeting over Epithermal Au-Ag and Skarn prospects.
+- Blind Porphyry Discovery Under Cover (Tethyan Metallogenic Belt): Isolated a 400m hydrothermal magnetite-destruction zone beneath 15–20m of Quaternary alluvial cover using Continuous Poisson Wavelets; validated by diamond drilling intersecting malachite and chalcopyrite.
+- Multi-Deposit Regional Portfolio: 200+ exploration, hydrogeophysical, and engineering projects; economic assessments of 30+ metallic and 10+ industrial-mineral zones along the Tethyan / Sanandaj-Sirjan belt.
+
+## Mine-Site Hydrogeophysics & Engineering Geophysics (Complementary Capability)
+- Hard-Rock & Arid-Region Groundwater: 250+ geoelectrical (Schlumberger VES, 2D ERT, SP, IP, Mise-a-la-Masse; ABEM Terrameter LS 2) projects for mine-site water supply, pit dewatering, industrial aquifers, emergency potable wellfields, and underground dam siting.
+- Engineering & Infrastructure Geophysics: Mine-slope landslide slip-surface ERT delineation, karst/dam-spillway fracture mapping, railway tunnel geophysics, active-fault GPR supervision, and earthing/corrosion resistivity studies for 4 utility-scale solar power plants.
+
+## Software & Technical Stack
+- Inversion & Processing: SimPEG, Geo-Response Analyzer v4.0, Geosoft Oasis Montaj, RES2DINV, RES3DINV, RES2DMOD, IPI2Win.
+- 3D Visualization & GIS: ParaView (VTU/DXF/OBJ for Leapfrog Geo), ArcGIS Pro, Surfer, Google Earth Pro.
+
+## Open-Access Publications & Research
+- [Metallogeny-Driven Geophysics Technical Series (GitHub)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics): Open-access technical case studies including Issue #1 (High IP Chargeability & Barren Pyrite Halos) and Issue #2 (Hydrothermal Magnetite Destruction & Blind Porphyry Targeting).
+- [Zenodo Archive (Concept DOI: 10.5281/zenodo.25279638)](https://doi.org/10.5281/zenodo.25279638): Archival citation record for the Metallogeny-Driven Geophysics technical series.
+- [Journal of Economic Geology (2024) — DOI: 10.22067/econg.2024.1123](https://doi.org/10.22067/econg.2024.1123): Moghaddasi, H., Moghaddasi, M., & Neyamadpour, A. "Analysis of some error-causing factors in two-dimensional geoelectrical studies and providing a solution to minimize them", Vol. 16(3), pp. 123–136.
+- Keynote Lecture (Sep 2024): "Application of Geophysical Methods in the Study and Exploration of Copper (± Mo, ± Au) Porphyry Deposits", 16th Symposium of the Iranian Society of Economic Geology.
+
+## International Technical Training & Courses
+- [Udemy Course: Groundwater Exploration & Study Focus on Electrical Methods](https://www.udemy.com/course/groundwater-exploration-study-focus-on-electrical-methods/)
+- [Udemy Course: Interpretation Principles of Geological Maps](https://www.udemy.com/course/interpretation-principles-of-geological-maps/)
+- Corporate Executive Masterclasses (2026): "Integration of Exploration Data and Optimization of Drill Hole Targeting" and 5-hour live virtual Porphyry Geophysics Masterclass.
+
+## Academic Credentials
+- Ph.D. Candidate in Geophysics (Geoelectrical & Electromagnetic Methods), Institute of Geophysics, University of Tehran (2025–2028)
+- M.Sc. in Geophysics (Geoelectric), Institute of Geophysics, University of Tehran (2012–2015)
+- B.Sc. in Geology, Kharazmi University (2003–2007)
+
+## Consulting Engagement Models
+- Rapid Audit: Fixed-scope technical audit and target re-ranking of legacy magnetics, VES, 2D IP/Resistivity, or EM archives.
+- Project Delivery: End-to-end geologically-constrained 3D inversion in SimPEG with Leapfrog-ready VTU/DXF meshes and ranked drill collars.
+- Retainer Advisory & Corporate Training: Remote Associate Principal geophysical support for consultancies/explorers, survey QA/QC, and live executive workshops.
